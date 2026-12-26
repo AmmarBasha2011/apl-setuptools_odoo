@@ -1,0 +1,20 @@
+{
+  "name": "setuptools_odoo",
+  "package": "setuptools-odoo",
+  "version": "1.0.0",
+  "title": "مكتبة setuptools_odoo للغة APL",
+  "description": "مكتبة setuptools_odoo للغة APL. كلمات عربية للغة APL تلف حزمة setuptools_odoo.",
+  "entry": "setuptools_odoo_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "setuptools-odoo"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "setuptools_odoo"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-setuptools_odoo"
+}
