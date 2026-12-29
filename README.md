@@ -1,3 +1,5 @@
+Last updated: 2026-12-26
+
 # مكتبة setuptools_odoo للغة APL
 
 مكتبة setuptools_odoo للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `setuptools_odoo`.
